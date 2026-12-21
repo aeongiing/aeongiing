@@ -2,7 +2,7 @@
     <img src="https://capsule-render.vercel.app/api?type=waving&color=0:e6d2f9,100:fdc9ca&height=180&text=Yewon's%20GitHub%20🫧&animation=fadeIn&fontColor=ffffff&fontSize=50" width="100%"/>
 <h2> 🌷 Welcome to my page 🌷</h2>
 <h4>Frontend Developer × Product Manager 🌈</h4><br>
-</div>
+<!-- </div>
 <div align="center">
   <a href="https://github.com/devxb/gitanimals">
     <img src="https://render.gitanimals.org/farms/aeongiing" width="49%" height="195"/>
@@ -10,7 +10,21 @@
   <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=aeongiing&theme=cobalt&border_radius=12&mode=weekly" alt="GitHub Streak" width="49%" height="195"/>
   </a>
 </div>
-</div>
+</div> -->
+<table align="center" width="100%">
+  <tr>
+    <td align="center" width="50%" valign="middle">
+      <a href="https://github.com/devxb/gitanimals">
+        <img src="https://render.gitanimals.org/farms/aeongiing" width="100%" alt="GitAnimals" />
+      </a>
+    </td>
+    <td align="center" width="50%" valign="middle">
+      <a href="https://git.io/streak-stats">
+        <img src="https://streak-stats.demolab.com?user=aeongiing&theme=cobalt&border_radius=12&mode=weekly" width="100%" alt="GitHub Streak" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 <br>
 <div align="center">
