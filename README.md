@@ -2,15 +2,6 @@
     <img src="https://capsule-render.vercel.app/api?type=waving&color=0:e6d2f9,100:fdc9ca&height=180&text=Yewon's%20GitHub%20🫧&animation=fadeIn&fontColor=ffffff&fontSize=50" width="100%"/>
 <h2> 🌷 Welcome to my page 🌷</h2>
 <h4>Frontend Developer × Product Manager 🌈</h4><br>
-<!-- </div>
-<div align="center">
-  <a href="https://github.com/devxb/gitanimals">
-    <img src="https://render.gitanimals.org/farms/aeongiing" width="49%" height="195"/>
-  </a>
-  <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=aeongiing&theme=cobalt&border_radius=12&mode=weekly" alt="GitHub Streak" width="49%" height="195"/>
-  </a>
-</div>
-</div> -->
 <table align="center" width="100%" border="0">
   <tr>
     <td align="center" width="50%" valign="middle">
@@ -25,7 +16,11 @@
     </td>
   </tr>
 </table>
-
+<br>
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=aeongiing&show_icons=true&theme=rose_pine" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aeongiing&layout=compact&theme=rose_pine" />
+</div>
 <br>
 <div align="center">
 <h2>🛠️ Tech Stacks</h2>
