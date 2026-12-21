@@ -11,14 +11,20 @@
   </a>
 </div>
 </div> -->
-<div align="center">
-  <a href="https://github.com/devxb/gitanimals">
-    <img src="https://render.gitanimals.org/farms/aeongiing" width="49%" alt="GitAnimals" />
-  </a>
-  <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com?user=aeongiing&theme=cobalt&border_radius=12&mode=weekly" width="49%" alt="GitHub Streak" />
-  </a>
-</div>
+<table align="center" width="100%" border="0">
+  <tr>
+    <td align="center" width="50%" valign="middle">
+      <a href="https://github.com/devxb/gitanimals">
+        <img src="https://render.gitanimals.org/farms/aeongiing" width="100%" alt="GitAnimals" />
+      </a>
+    </td>
+    <td align="center" width="50%" valign="middle">
+      <a href="https://git.io/streak-stats">
+        <img src="https://streak-stats.demolab.com?user=aeongiing&theme=cobalt&border_radius=12&mode=weekly" width="100%" alt="GitHub Streak" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 <br>
 <div align="center">
