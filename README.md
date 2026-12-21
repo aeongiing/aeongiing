@@ -23,7 +23,7 @@
       <img width="100%" src="https://github-readme-stats.vercel.app/api?username=aeongiing&show_icons=true&theme=rose_pine" />
     </td>
     <td width="50%" align="center">
-      <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aeongiing&layout=compact&theme=rose_pine&card_width=450&size_weight=0.2&count_weight=0.8&hide=makefile,cmake,starlark,shell,dockerfile,mako&langs_count=6" />
+      <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aeongiing&layout=compact&theme=rose_pine&card_width=450" />
     </td>
   </tr>
 </table>
