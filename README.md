@@ -7,7 +7,7 @@
   <a href="https://github.com/devxb/gitanimals">
     <img src="https://render.gitanimals.org/farms/aeongiing" width="49%"/>
   </a>
-  <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=aeongiing&theme=cobalt&border_radius=12&mode=weekly" alt="GitHub Streak" />
+  <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=aeongiing&theme=cobalt&border_radius=12&mode=weekly" alt="GitHub Streak" width="49%"/>
   </a>
 </div>
 </div>
