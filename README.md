@@ -14,7 +14,7 @@
 <table align="center" width="100%" border="0">
   <tr>
     <td align="center" width="50%" valign="middle">
-      <a href="https://github.com/devxb/gitanimals">
+      <a href="https://www.gitanimals.org/en-US?utm_medium=image&utm_source=aeongiing&utm_content=farm">
         <img src="https://render.gitanimals.org/farms/aeongiing" width="100%" alt="GitAnimals" />
       </a>
     </td>
