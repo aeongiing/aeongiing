@@ -17,10 +17,16 @@
   </tr>
 </table>
 <br>
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=aeongiing&show_icons=true&theme=rose_pine" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aeongiing&layout=compact&theme=rose_pine" />
-</div>
+<table align="center" width="100%">
+  <tr>
+    <td width="50%" align="center">
+      <img width="100%" src="https://github-readme-stats.vercel.app/api?username=aeongiing&show_icons=true&theme=rose_pine" />
+    </td>
+    <td width="50%" align="center">
+      <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aeongiing&layout=compact&theme=rose_pine&card_width=450" />
+    </td>
+  </tr>
+</table>
 <br>
 <div align="center">
 <h2>🛠️ Tech Stacks</h2>
