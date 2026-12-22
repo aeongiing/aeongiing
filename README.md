@@ -1,7 +1,7 @@
 <div align="center">
     <img src="https://capsule-render.vercel.app/api?type=waving&color=0:e6d2f9,100:fdc9ca&height=180&text=Yewon's%20GitHub%20🫧&animation=fadeIn&fontColor=ffffff&fontSize=50" width="100%"/>
 <h2> Jeong Yewon (Zoey) </h2>
-<h4>Frontend Developer × Product Manager 🌈</h4><br>
+<h4>Frontend Developer × Product Manager</h4><br>
 <table align="center" width="100%" border="0">
   <tr>
     <td align="center" width="50%" valign="middle">
